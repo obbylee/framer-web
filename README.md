@@ -1,3 +1,18 @@
+This project is a personal journey to learn and master modern web development technologies. It focuses on building a responsive and interactive website using a powerful tech stack.
+
+Key Technologies
+
+    - Next.js: A React framework for building full-stack applications.
+
+    - Tailwind CSS: A utility-first CSS framework for rapid styling.
+
+    - Framer Motion: A production-ready animation library for React.
+
+Design Inspiration
+
+The design for this project is adapted from the "SaaS Website UI Kit — Framer Website Kit" created by Framer. You can find the original design on Figma:
+https://www.figma.com/community/file/1347551304372055519
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
