@@ -1,18 +1,34 @@
-import Image from "next/image";
+"use client";
+
 import cogImage from "@/assets/cog.png";
 import cylinderImage from "@/assets/cylinder.png";
 import noodle from "@/assets/noodle.png";
 
+import { motion, useScroll, useTransform } from "motion/react";
+import { useRef } from "react";
+
 export default function Hero() {
+  const heroRef = useRef(null);
+
+  const { scrollYProgress } = useScroll({
+    target: heroRef,
+    offset: ["start end", "end start"],
+  });
+
+  const translateY = useTransform(scrollYProgress, [0, 1], [150, -150]);
+
   return (
-    <section className="pt-8 pb-20 md:pt-5 md:pb-10 overflow-x-clip bg-[radial-gradient(ellipse_200%_100%_at_bottom_left,#183EC2,#EAEEFE_100%)]">
+    <section
+      ref={heroRef}
+      className="relative pt-8 pb-20 md:pt-5 md:pb-10 overflow-x-clip bg-[radial-gradient(ellipse_200%_100%_at_bottom_left,#183EC2,#EAEEFE_100%)]"
+    >
       <div className="container mx-auto px-5 lg:px-20">
         <div className="md:flex items-center">
-          <div className="md:w-[478px]">
+          <div className="md:w-[478px] lg:flex-1">
             <div className="tag">Version 2.0 is here</div>
 
             <h1 className="mt-6 text-5xl md:text-7xl font-bold tracking-tighter bg-gradient-to-b from-black to-[#001E80] text-transparent bg-clip-text">
-              Pathaway to productivity
+              Pathway to productivity
             </h1>
 
             <p className="mt-6 text-xl text-[#010D3E] tracking-tight">
@@ -40,26 +56,34 @@ export default function Hero() {
           </div>
 
           <div className="relative mt-20 md:mt-0 md:h-[648px] md:flex-1">
-            <Image
-              src={cogImage}
+            <motion.img
+              src={cogImage.src}
               alt="Cog Image"
               className="md:absolute md:h-full md:w-auto md:max-w-none md:-left-6 lg:left-0"
+              animate={{ y: [-30, 30] }}
+              transition={{
+                duration: 3,
+                repeat: Infinity,
+                repeatType: "mirror",
+                ease: "easeInOut",
+              }}
             />
 
-            <Image
-              src={cylinderImage}
+            <motion.img
+              src={cylinderImage.src}
               alt="cylinder"
               height={220}
               width={220}
               className="hidden md:block md:absolute -top-8 -left-32"
+              style={{ translateY: translateY }}
             />
 
-            <Image
-              src={noodle}
+            <motion.img
+              src={noodle.src}
               alt="noodle"
               width={220}
-              // height={220}
               className="hidden lg:block absolute top-[524px] left-[448px] rotate-[30deg]"
+              style={{ translateY: translateY }}
             />
           </div>
         </div>

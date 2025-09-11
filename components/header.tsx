@@ -28,7 +28,13 @@ export default function Header() {
       <div className="py-5">
         <div className="container px-5 lg:px-20 mx-auto">
           <div className="flex items-center justify-between">
-            <Image alt="logo" src={logo} height={40} width={40} />
+            <Image
+              alt="logo"
+              src={logo}
+              height={40}
+              width={40}
+              priority={false}
+            />
             <svg
               className="size-5 md:hidden"
               viewBox="0 0 20 20"

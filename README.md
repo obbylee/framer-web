@@ -1,21 +1,36 @@
-This project is a personal journey to learn and master modern web development technologies. It focuses on building a responsive and interactive website using a powerful tech stack.
+This project is a personal journey into modern web development, focusing on building a responsive and interactive website with a powerful tech stack. This README outlines the project's core technologies, design inspiration, and instructions for getting started.
 
-Key Technologies
+---
 
-    - Next.js: A React framework for building full-stack applications.
+### ✨ Key Features & Technologies
 
-    - Tailwind CSS: A utility-first CSS framework for rapid styling.
+- **Next.js**: A powerful React framework used for building a full-stack application, leveraging features like server-side rendering (SSR) and static site generation (SSG) for optimal performance.
 
-    - Framer Motion: A production-ready animation library for React.
+- **Tailwind CSS**: A utility-first CSS framework that allows for rapid UI development and ensures a consistent, responsive design across all screen sizes.
 
-Design Inspiration
+- **Framer Motion**: A production-ready animation library that brings the user interface to life with smooth, interactive animations and transitions.
 
-The design for this project is adapted from the "SaaS Website UI Kit — Framer Website Kit" created by Framer. You can find the original design on Figma:
-https://www.figma.com/community/file/1347551304372055519
+---
+
+### 🎨 Design & Inspiration
+
+The design of this project is an adaptation of the "SaaS Website UI Kit — Framer Website Kit." This UI kit provides a sleek and modern foundation for the website's visual aesthetic.
+
+- Original Figma Design: https://www.figma.com/community/file/1347551304372055519
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+---
+
+### 💻 Video Tutorial
+
+This project was built by coding along with a tutorial that guides you through creating a SaaS landing page using Next.js, Tailwind CSS, and Framer Motion. The video covers key aspects of the build, including project setup, folder structure, and implementing dynamic animations like Parallax effects and infinite scrolling.
+
+- Video Link: https://www.youtube.com/watch?v=7hi5zwO75yc&ab_channel=FrontendTribe
+
+---
+
+### 🚀 Getting Started
 
 First, run the development server:
 
@@ -33,18 +48,29 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+### 📚 Learn More
 
-To learn more about Next.js, take a look at the following resources:
+For a deeper dive into the technologies used, here are some helpful resources:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Next.js Documentation: Learn about Next.js features and API.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+  - https://nextjs.org/docs
 
-## Deploy on Vercel
+- Next.js Tutorial: An interactive, step-by-step guide.
+
+  - https://nextjs.org/learn
+
+- Tailwind CSS Documentation: Explore the utility classes.
+
+  - https://tailwindcss.com/docs
+
+- Framer Motion Documentation: Discover how to create powerful animations.
+
+  - https://www.framer.com/motion/
+
+### ☁️ Deployment
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 

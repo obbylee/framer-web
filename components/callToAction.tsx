@@ -1,10 +1,25 @@
-import Image from "next/image";
+"use client";
+
 import starImage from "@/assets/star.png";
 import springImage from "@/assets/spring.png";
+import { motion, useScroll, useTransform } from "motion/react";
+import { useRef } from "react";
 
 export default function CallToAction() {
+  const sectionRef = useRef(null);
+
+  const { scrollYProgress } = useScroll({
+    target: sectionRef,
+    offset: ["start end", "end start"],
+  });
+
+  const translateY = useTransform(scrollYProgress, [0, 1], [150, -150]);
+
   return (
-    <section className="bg-gradient-to-b from-white to-[#d2dcff] py-24 overflow-x-clip">
+    <section
+      ref={sectionRef}
+      className="relative bg-gradient-to-b from-white to-[#d2dcff] py-24 overflow-x-clip"
+    >
       <div className="container mx-auto px-5 lg:px-20">
         <div className="section-heading relative">
           <h2 className="section-title">Sign up for free today</h2>
@@ -13,18 +28,24 @@ export default function CallToAction() {
             your progress and motavte you efforts.
           </p>
 
-          <Image
-            src={starImage}
+          <motion.img
+            src={starImage.src}
             alt="Star Image"
             width={360}
-            className="absolute -left-[350px] -top-[137px]"
+            className="hidden md:block md:absolute md:-left-[350px] md:-top-[137px]"
+            style={{
+              translateY: translateY,
+            }}
           />
 
-          <Image
-            src={springImage}
+          <motion.img
+            src={springImage.src}
             alt="Spring Image"
             width={360}
-            className="absolute -right-[331px] -top-[19px]"
+            className="hidden md:block md:absolute md:-right-[331px] md:-top-[19px]"
+            style={{
+              translateY: translateY,
+            }}
           />
         </div>
 

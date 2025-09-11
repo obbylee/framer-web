@@ -6,7 +6,13 @@ export default function Footer() {
     <footer className="bg-black text-[#bcbcbc] text-sm py-10 text-center">
       <div className="container mx-auto px-5 lg:px-20">
         <div className="inline-flex relative before:content-[''] before:top-2 before:bottom-0 before:w-full before:blur before:bg-[linear-gradient(to_right,#f97bff,#fb92cf,#ffdd9b,#c2f0b1,#2fd8fe)] before:absolute">
-          <Image src={logo} alt="Logo" height={40} className="relative" />
+          <Image
+            src={logo}
+            alt="Logo"
+            height={40}
+            className="relative"
+            priority={false}
+          />
         </div>
 
         <nav className="flex flex-col md:flex-row md:justify-center gap-6 mt-6">
